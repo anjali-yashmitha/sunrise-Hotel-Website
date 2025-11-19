@@ -319,7 +319,7 @@ For questions or feedback about this project:
 
 ## 📝 License
 
-This project is created for educational purposes as part of a web design assignment.
+This project is available for portfolio and professional use. Feel free to explore the code and design implementation.
 
 ---
 
